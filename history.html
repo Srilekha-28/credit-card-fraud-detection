@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<title>Transaction History</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <h1 class="page-title">
+        📋 Transaction History
+    </h1>
+
+    <p class="page-subtitle">
+        View, search and manage all recorded transactions.
+    </p>
+
+    <!-- Search & Filter -->
+
+    <div class="history-controls">
+
+        <input
+        type="text"
+        id="searchInput"
+        placeholder="🔍 Search by Location">
+
+        <select id="filterRisk">
+
+            <option value="">
+                All Risks
+            </option>
+
+            <option value="Low">
+                🟢 Low Risk
+            </option>
+
+            <option value="Medium">
+                🟡 Medium Risk
+            </option>
+
+            <option value="High">
+                🔴 High Risk
+            </option>
+
+        </select>
+
+    </div>
+
+    <!-- Transaction Table -->
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>🆔 ID</th>
+
+                <th>💰 Amount</th>
+
+                <th>📍 Location</th>
+
+                <th>⚠️ Risk Level</th>
+
+                <th>🤖 Prediction</th>
+
+                <th>🛠 Action</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody id="historyBody">
+
+        </tbody>
+
+    </table>
+
+    <!-- Back Button -->
+
+    <div class="back-btn-container">
+
+        <a
+        href="user-dashboard.html"
+        class="btn">
+
+            🏠 Back To Dashboard
+
+        </a>
+
+    </div>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/analytics.js"></script>
+<script src="js/history.js"></script>
+
+</body>
+
+</html>

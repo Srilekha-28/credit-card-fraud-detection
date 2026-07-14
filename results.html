@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Results</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="auth-container">
+
+    <div class="auth-card result-card">
+
+       <h1 class="result-title">
+🛡️ Fraud Analysis Result
+</h1>
+
+        <div id="alertBox" class="alert-box">
+            <h2 id="prediction"></h2>
+        </div>
+
+        <div class="stats-grid">
+
+            <div class="stat-card">
+               <h3>📊 Risk Score</h3>
+<h2 id="riskScore"></h2>
+            </div>
+
+            <div class="stat-card">
+             <h3>🎯 Confidence</h3>
+                <h2 id="confidence"></h2>
+            </div>
+
+            <div class="stat-card">
+                <h3>⚠️ Risk Level</h3>
+                <h2 id="riskLevel"></h2>
+            </div>
+
+        </div>
+
+        <div class="reasons-box">
+
+          <h2>🔍 Reasons</h2>
+
+            <ul id="reasons"></ul>
+
+        </div>
+
+        <a href="user-dashboard.html" class="btn dashboard-btn">
+            Dashboard
+        </a>
+
+    </div>
+
+</div>
+
+<script src="js/fraudEngine.js"></script>
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Transaction Form</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="auth-container">
+
+    <div class="auth-card">
+
+        <h1>💳 New Transaction</h1>
+
+        <p style="
+            text-align:center;
+            margin-bottom:25px;
+            color:#cbd5e1;
+            line-height:1.6;">
+            Enter transaction details to analyze whether the
+            transaction is legitimate or potentially fraudulent.
+        </p>
+<form id="transactionForm">
+
+    <input
+        type="number"
+        id="amount"
+        placeholder="💰 Enter Transaction Amount"
+        required
+    >
+
+    <input
+        type="text"
+        id="location"
+        placeholder="📍 Enter Location"
+        required
+    >
+
+    <input
+        type="time"
+        id="time"
+        required
+    >
+
+    <select
+        id="transactionType"
+        required
+    >
+
+        <option value="">
+            📱 Select Transaction Type
+        </option>
+
+        <option>Mobile</option>
+
+        <option>ATM</option>
+
+        <option>Online</option>
+
+    </select>
+
+    <input
+        type="number"
+        id="frequency"
+        placeholder="🔄 Transaction Frequency"
+        required
+    >
+
+    <button type="submit">
+        Analyze Transaction
+    </button>
+
+</form>
+        <a
+            href="user-dashboard.html"
+            class="btn dashboard-btn"
+        >
+            🏠 Back To Dashboard
+        </a>
+
+    </div>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/fraudEngine.js"></script>
+
+</body>
+</html>

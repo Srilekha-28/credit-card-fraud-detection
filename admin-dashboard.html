@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+
+<title>Admin Dashboard</title>
+
+<link rel="stylesheet"
+href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<h1 class="page-title">
+🛡️ Admin Dashboard
+</h1>
+
+<p class="page-subtitle">
+Monitor users, transactions, fraud activities and system performance.
+</p>
+
+<!-- Statistics Cards -->
+
+<div class="cards">
+
+<div class="card">
+
+<h2 id="totalUsers">0</h2>
+
+<p>👥 Total Users</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="totalTransactionsAdmin">0</h2>
+
+<p>💳 Total Transactions</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="fraudCountAdmin">0</h2>
+
+<p>🚨 Fraud Transactions</p>
+
+</div>
+
+<div class="card">
+
+<h2 id="accuracy">100%</h2>
+
+<p>🎯 Detection Accuracy</p>
+
+</div>
+
+</div>
+
+<!-- Users Section -->
+
+<h2 class="section-title">
+👥 User Management
+</h2>
+
+<div class="history-controls">
+
+<input
+type="text"
+id="userSearch"
+placeholder="🔍 Search Users">
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>👤 Name</th>
+
+<th>📧 Email</th>
+
+<th>🛡️ Role</th>
+
+<th>⚙️ Action</th>
+
+</tr>
+
+</thead>
+
+<tbody id="userTable">
+
+</tbody>
+
+</table>
+
+<br><br>
+
+<!-- Transactions Section -->
+
+<h2 class="section-title">
+💳 Transaction Monitoring
+</h2>
+
+<div class="history-controls">
+
+<input
+type="text"
+id="transactionSearch"
+placeholder="🔍 Search Location">
+
+</div>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>💰 Amount</th>
+
+<th>📍 Location</th>
+
+<th>⚠️ Risk</th>
+
+<th>🤖 Prediction</th>
+
+</tr>
+
+</thead>
+
+<tbody id="transactionTable">
+
+</tbody>
+
+</table>
+
+<br><br>
+
+<!-- Suspicious Activities -->
+
+<h2 class="section-title">
+🚨 Suspicious Activities
+</h2>
+
+<table>
+
+<thead>
+
+<tr>
+
+<th>🆔 ID</th>
+
+<th>💰 Amount</th>
+
+<th>⚠️ Risk</th>
+
+</tr>
+
+</thead>
+
+<tbody id="suspiciousTable">
+
+</tbody>
+
+</table>
+
+<br><br>
+
+<!-- Fraud Trend Chart -->
+
+<div class="chart-card">
+
+<h2>
+📈 Fraud Monitoring Chart
+</h2>
+
+<canvas
+id="lineChart"
+width="700"
+height="300">
+</canvas>
+
+</div>
+
+<!-- Buttons -->
+
+<div class="action-buttons">
+
+<a
+href="user-dashboard.html"
+class="btn action-btn">
+
+🏠 User Dashboard
+
+</a>
+
+<button
+onclick="logout()"
+class="btn action-btn logout-btn">
+
+🚪 Logout
+
+</button>
+
+</div>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/admin.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>User Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<h1 class="page-title">
+👋 Welcome To Your Dashboard
+</h1>
+
+<div class="cards">
+
+<div class="card">
+<h2 id="totalTransactions">0</h2>
+<p>💳 Total Transactions</p>
+</div>
+
+<div class="card">
+<h2 id="fraudCount">0</h2>
+<p>🚨 Fraud Transactions</p>
+</div>
+
+<div class="card">
+<h2 id="legitCount">0</h2>
+<p>✅ Legitimate Transactions</p>
+</div>
+
+</div>
+
+<div class="action-buttons">
+
+<a
+href="transaction.html"
+class="btn action-btn">
+
+💳 New Transaction
+
+</a>
+
+<a
+href="analytics.html"
+class="btn action-btn">
+
+📊 Analytics Dashboard
+
+</a>
+
+<a
+href="history.html"
+class="btn action-btn">
+
+📜 Transaction History
+
+</a>
+
+<button
+onclick="logout()"
+class="btn action-btn logout-btn">
+
+🚪 Logout
+
+</button>
+
+</div>
+
+<div class="card" style="margin-top:40px;">
+
+<h2 style="color:white;font-size:32px;">
+📌 Quick Summary
+</h2>
+
+<p style="font-size:18px;margin-top:15px;">
+
+Monitor transactions, detect fraudulent activities,
+view analytics reports, and track transaction history
+from a single dashboard.
+
+</p>
+
+</div>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/user.js"></script>
+
+</body>
+</html>

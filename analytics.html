@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Analytics Dashboard</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<h1 class="page-title">
+📊 Analytics Dashboard
+</h1>
+
+<div class="cards">
+
+<div class="card">
+<h3>💳 Total Transactions</h3>
+<h2 id="totalCount">0</h2>
+</div>
+
+<div class="card">
+<h3>🚨 Fraud Transactions</h3>
+<h2 id="fraudTotal">0</h2>
+</div>
+
+<div class="card">
+<h3>✅ Legitimate Transactions</h3>
+<h2 id="legitTotal">0</h2>
+</div>
+
+</div>
+
+
+<div class="charts-grid">
+
+<!-- PIE CHART -->
+
+<div class="chart-card">
+
+<h2>
+🥧 Fraud Pie Chart
+</h2>
+
+<canvas
+id="pieChart"
+width="450"
+height="350">
+</canvas>
+
+<div class="chart-legend">
+
+<span>🔴 Fraud</span>
+
+<span>🟢 Legitimate</span>
+
+</div>
+
+</div>
+
+
+<!-- BAR CHART -->
+
+<div class="chart-card">
+
+<h2>
+📈 Transactions Bar Chart
+</h2>
+
+<canvas
+id="barChart"
+width="500"
+height="350">
+</canvas>
+
+<div class="chart-legend">
+
+<span>📊 Transaction Count</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+<div class="back-btn-container">
+
+<a
+href="user-dashboard.html"
+class="btn">
+
+🏠 Back To Dashboard
+
+</a>
+
+</div>
+
+</div>
+
+<script src="js/storage.js"></script>
+<script src="js/charts.js"></script>
+
+</body>
+</html>
